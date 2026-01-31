@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Smart Waste Insight Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Chart.js CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<div class="app">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+        <h2>♻ Waste Insight</h2>
+
+        <button data-page="dashboard">Dashboard</button>
+        <button data-page="classify">Classify</button>
+        <button data-page="analytics">Analytics</button>
+        <button data-page="records">Records</button>
+        <button id="darkToggle">🌙 Dark Mode</button>
+        <button id="exportBtn">⬇ Export CSV</button>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="content">
+
+        <!-- DASHBOARD -->
+        <section id="dashboard" class="page">
+            <h1>Dashboard Overview</h1>
+
+            <div class="cards">
+                <div class="card">
+                    Total Actions
+                    <span id="total">0</span>
+                </div>
+
+                <div class="card green">
+                    Sustainability Score
+                    <span id="score">50</span>
+                </div>
+
+                <div class="card red">
+                    Risk Level
+                    <span id="risk">Low</span>
+                </div>
+            </div>
+
+            <p id="prediction"></p>
+        </section>
+
+        <!-- CLASSIFY -->
+        <section id="classify" class="page hidden">
+            <h1>Waste Classification</h1>
+
+            <input id="item" placeholder="Enter waste item (plastic, food, battery)">
+            <select id="area">
+                <option>Home</option>
+                <option>College</option>
+                <option>Hostel</option>
+                <option>Public Area</option>
+            </select>
+
+            <button id="analyzeBtn">Analyze</button>
+
+            <div id="output"></div>
+        </section>
+
+        <!-- ANALYTICS -->
+        <section id="analytics" class="page hidden">
+            <h1>Analytics</h1>
+
+            <div class="chart-grid">
+                <div class="chart-card">
+                    <h3>Waste Distribution</h3>
+                    <canvas id="pieChart"></canvas>
+                </div>
+
+                <div class="chart-card">
+                    <h3>Waste Count Analysis</h3>
+                    <canvas id="barChart"></canvas>
+                </div>
+            </div>
+        </section>
+
+        <!-- RECORDS -->
+        <section id="records" class="page hidden">
+            <h1>Records</h1>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Item</th>
+                        <th>Category</th>
+                        <th>Area</th>
+                        <th>Impact</th>
+                    </tr>
+                </thead>
+                <tbody id="table"></tbody>
+            </table>
+        </section>
+
+    </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

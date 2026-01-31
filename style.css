@@ -1,0 +1,144 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f1f5f9;
+}
+
+body.dark {
+    background: #0f172a;
+    color: white;
+}
+
+.app {
+    display: flex;
+    height: 100vh;
+}
+
+/* SIDEBAR */
+.sidebar {
+    width: 240px;
+    background: #1e293b;
+    color: white;
+    padding: 20px;
+}
+
+.sidebar h2 {
+    margin-bottom: 20px;
+}
+
+.sidebar button {
+    width: 100%;
+    margin-bottom: 10px;
+    padding: 10px;
+    background: #334155;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.sidebar button:hover {
+    background: #475569;
+}
+
+/* CONTENT */
+.content {
+    flex: 1;
+    padding: 30px;
+    overflow-y: auto;
+}
+
+.page.hidden {
+    display: none;
+}
+
+/* CARDS */
+.cards {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    width: 220px;
+    font-size: 14px;
+}
+
+.card span {
+    display: block;
+    font-size: 32px;
+    font-weight: bold;
+}
+
+.green {
+    border-left: 6px solid green;
+}
+
+.red {
+    border-left: 6px solid red;
+}
+
+body.dark .card {
+    background: #1e293b;
+}
+
+/* FORM */
+input, select {
+    padding: 10px;
+    width: 300px;
+    margin: 10px 0;
+    display: block;
+}
+
+button {
+    padding: 10px 20px;
+    background: green;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+/* TABLE */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+}
+
+body.dark table {
+    background: #1e293b;
+}
+
+th, td {
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+}
+
+/* CHART FIX */
+.chart-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    margin-top: 20px;
+}
+
+.chart-card {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    height: 400px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+body.dark .chart-card {
+    background: #1e293b;
+}
+
+.chart-card canvas {
+    width: 100% !important;
+    height: 280px !important;
+}
